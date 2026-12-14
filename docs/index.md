@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1624 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1625 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1298,6 +1298,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Miami (Estados Unidos) vs Pergamino (Argentina): Miami (Estados Unidos) es 8,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-pergamino-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-pergamino-ar>
 - [Venta en Miami (Estados Unidos) vs Perpignan (Francia): Miami (Estados Unidos) es 3,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-perpignan-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-perpignan-fr>
 - [Venta en Miami (Estados Unidos) vs Petrópolis (Brasil): Miami (Estados Unidos) es 5,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-petropolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-petropolis-br>
+- [Venta en Miami (Estados Unidos) vs Phoenix (Estados Unidos): Miami (Estados Unidos) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-vs-phoenix.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-vs-phoenix>
 - [Venta en Miami (Estados Unidos) vs Pilar (Argentina): Miami (Estados Unidos) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-pilar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-pilar-ar>
 - [Venta en Miami (Estados Unidos) vs Poitiers (Francia): Miami (Estados Unidos) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-poitiers-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-poitiers-fr>
 - [Venta en Miami (Estados Unidos) vs Ponta Delgada (Portugal): Miami (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-ponta-delgada-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-ponta-delgada-pt>
