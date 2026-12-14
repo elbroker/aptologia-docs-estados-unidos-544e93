@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1625 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1627 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1061,6 +1061,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs Eusébio (Brasil): Dallas (Estados Unidos) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-eusebio-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-eusebio-br>
 - [Venta en Dallas (Estados Unidos) vs Exaltación de la Cruz (Argentina): Dallas (Estados Unidos) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-exaltacion-de-la-cruz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-exaltacion-de-la-cruz-ar>
 - [Venta en Dallas (Estados Unidos) vs Ezeiza (Argentina): Dallas (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-ezeiza-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-ezeiza-ar>
+- [Venta en Dallas (Estados Unidos) vs Fafe (Portugal): Fafe (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-fafe-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-fafe-pt>
 - [Venta en Dallas (Estados Unidos) vs Faro (Portugal): Faro (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-faro-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-faro-pt>
 - [Venta en Dallas (Estados Unidos) vs Fernando de la Mora (Paraguay): Dallas (Estados Unidos) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-fernando-de-la-mora-py.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-fernando-de-la-mora-py>
 - [Venta en Dallas (Estados Unidos) vs Figueira da Foz (Portugal): Figueira da Foz (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-figueira-da-foz-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-figueira-da-foz-pt>
@@ -1099,6 +1100,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs La Seyne-sur-Mer (Francia): Dallas (Estados Unidos) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-la-seyne-sur-mer-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-la-seyne-sur-mer-fr>
 - [Venta en Dallas (Estados Unidos) vs Lacar (Argentina): Dallas (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lacar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lacar-ar>
 - [Venta en Dallas (Estados Unidos) vs Lagoa Santa (Brasil): Dallas (Estados Unidos) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lagoa-santa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lagoa-santa-br>
+- [Venta en Dallas (Estados Unidos) vs Langley (Canadá): Langley (Canadá) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-langley-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-langley-ca>
 - [Venta en Dallas (Estados Unidos) vs Lanús (Argentina): Dallas (Estados Unidos) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lanus-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lanus-ar>
 - [Venta en Dallas (Estados Unidos) vs Las Palmas de Gran Canaria (España): Las Palmas de Gran Canaria (España) es 1,1 veces más cara en dólares (diciembre de 2026](comparar-venta-dallas-us-vs-las-palmas-de-gran-canaria-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-las-palmas-de-gran-canaria-es>
 - [Venta en Dallas (Estados Unidos) vs Limoges (Francia): Dallas (Estados Unidos) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-limoges-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-limoges-fr>
