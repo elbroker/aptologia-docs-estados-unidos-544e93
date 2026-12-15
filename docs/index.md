@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1683 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1685 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1285,6 +1285,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Estados Unidos: precio mediano US$ 430.000 y US$ 2.377 por m² (diciembre de 2026)](indice-precios-venta-estados-unidos.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-estados-unidos>
 - [Venta en Los Ángeles (Estados Unidos): precio mediano US$ 672.500 (diciembre de 2026)](indice-precios-venta-los-angeles-estados-unidos.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-los-angeles-estados-unidos>
 - [Venta en Miami (Estados Unidos) por número de habitaciones: de US$ 509.000 (estudio o 1 habitación) a US$ 850.000 (4 o más habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-miami-estados-unidos.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-miami-estados-unidos>
+- [Venta en Miami (Estados Unidos) vs Miramar (Argentina): Miami (Estados Unidos) es 7,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-miramar-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-miramar-ar>
 - [Venta en Miami (Estados Unidos) vs Mogi das Cruzes (Brasil): Miami (Estados Unidos) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-mogi-das-cruzes-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-mogi-das-cruzes-br>
 - [Venta en Miami (Estados Unidos) vs Moita (Portugal): Miami (Estados Unidos) es 1,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-moita-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-moita-pt>
 - [Venta en Miami (Estados Unidos) vs Montauban (Francia): Miami (Estados Unidos) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-miami-us-vs-montauban-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-miami-us-vs-montauban-fr>
@@ -1628,6 +1629,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Phoenix (Estados Unidos) vs Saskatoon (Canadá): Phoenix (Estados Unidos) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-saskatoon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-saskatoon-ca>
 - [Venta en Phoenix (Estados Unidos) vs Setúbal (Portugal): Setúbal (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-setubal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-setubal-pt>
 - [Venta en Phoenix (Estados Unidos) vs Sintra (Portugal): Sintra (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sintra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sintra-pt>
+- [Venta en Phoenix (Estados Unidos) vs Soacha (Colombia): Phoenix (Estados Unidos) es 8,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-soacha-co.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-soacha-co>
 - [Venta en Phoenix (Estados Unidos) vs Sobradinho (Brasil): Phoenix (Estados Unidos) es 2,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sobradinho-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sobradinho-br>
 - [Venta en Phoenix (Estados Unidos) vs Sorocaba (Brasil): Phoenix (Estados Unidos) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sorocaba-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sorocaba-br>
 - [Venta en Phoenix (Estados Unidos) vs Strasbourg (Francia): Phoenix (Estados Unidos) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-strasbourg-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-strasbourg-fr>
