@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1682 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1683 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1107,6 +1107,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs Lanús (Argentina): Dallas (Estados Unidos) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lanus-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lanus-ar>
 - [Venta en Dallas (Estados Unidos) vs Las Palmas de Gran Canaria (España): Las Palmas de Gran Canaria (España) es 1,1 veces más cara en dólares (diciembre de 2026](comparar-venta-dallas-us-vs-las-palmas-de-gran-canaria-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-las-palmas-de-gran-canaria-es>
 - [Venta en Dallas (Estados Unidos) vs Le Havre (Francia): Dallas (Estados Unidos) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-le-havre-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-le-havre-fr>
+- [Venta en Dallas (Estados Unidos) vs Leiria (Portugal): Leiria (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-leiria-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-leiria-pt>
 - [Venta en Dallas (Estados Unidos) vs Limoges (Francia): Dallas (Estados Unidos) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-limoges-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-limoges-fr>
 - [Venta en Dallas (Estados Unidos) vs Lisboa (Portugal): Lisboa (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lisboa-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lisboa-pt>
 - [Venta en Dallas (Estados Unidos) vs Lomas de Zamora (Argentina): Dallas (Estados Unidos) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-lomas-de-zamora-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lomas-de-zamora-ar>
