@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1660 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1661 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1261,6 +1261,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs Villa Robles (Argentina): Dallas (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-villa-robles-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-villa-robles-ar>
 - [Venta en Dallas (Estados Unidos) vs Villa la Angostura (Argentina): Dallas (Estados Unidos) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-villa-la-angostura-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-villa-la-angostura-ar>
 - [Venta en Dallas (Estados Unidos) vs Viseu (Portugal): Viseu (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-viseu-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-viseu-pt>
+- [Venta en Dallas (Estados Unidos) vs Vitoria - Gasteiz (España): Vitoria - Gasteiz (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-vitoria-gasteiz-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-vitoria-gasteiz-es>
 - [Venta en Dallas (Estados Unidos) vs West Kelowna (Canadá): West Kelowna (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-west-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-west-kelowna-ca>
 - [Venta en Dallas (Estados Unidos) vs West Vancouver (Canadá): West Vancouver (Canadá) es 7,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-west-vancouver-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-west-vancouver-ca>
 - [Venta en Dallas (Estados Unidos) vs Zapallar (Chile): Zapallar (Chile) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-zapallar-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-zapallar-cl>
