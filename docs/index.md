@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1715 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1716 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1237,6 +1237,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs Sesimbra (Portugal): Sesimbra (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-sesimbra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-sesimbra-pt>
 - [Venta en Dallas (Estados Unidos) vs Silves (Portugal): Silves (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-silves-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-silves-pt>
 - [Venta en Dallas (Estados Unidos) vs Sintra (Portugal): Sintra (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-sintra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-sintra-pt>
+- [Venta en Dallas (Estados Unidos) vs Soacha (Colombia): Dallas (Estados Unidos) es 6,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-soacha-co.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-soacha-co>
 - [Venta en Dallas (Estados Unidos) vs Sobradinho (Brasil): Dallas (Estados Unidos) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-sobradinho-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-sobradinho-br>
 - [Venta en Dallas (Estados Unidos) vs São Leopoldo (Brasil): Dallas (Estados Unidos) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-sao-leopoldo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-sao-leopoldo-br>
 - [Venta en Dallas (Estados Unidos) vs São Paulo (Brasil): Dallas (Estados Unidos) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-dallas-us-vs-sao-paulo-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-sao-paulo-br>
