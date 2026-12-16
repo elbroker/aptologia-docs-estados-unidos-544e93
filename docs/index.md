@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1730 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1731 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1683,6 +1683,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Phoenix (Estados Unidos) vs Taguatinga (Brasil): Phoenix (Estados Unidos) es 3,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-taguatinga-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-taguatinga-br>
 - [Venta en Phoenix (Estados Unidos) vs Talca (Chile): Phoenix (Estados Unidos) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-talca-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-talca-cl>
 - [Venta en Phoenix (Estados Unidos) vs Tandil (Argentina): Phoenix (Estados Unidos) es 3,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-tandil-ar>
+- [Venta en Phoenix (Estados Unidos) vs Taubaté (Brasil): Phoenix (Estados Unidos) es 3,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-taubate-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-taubate-br>
 - [Venta en Phoenix (Estados Unidos) vs Tavira (Portugal): Tavira (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-tavira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-tavira-pt>
 - [Venta en Phoenix (Estados Unidos) vs Temuco (Chile): Phoenix (Estados Unidos) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-temuco-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-temuco-cl>
 - [Venta en Phoenix (Estados Unidos) vs Tigre (Argentina): Phoenix (Estados Unidos) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-tigre-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-tigre-ar>
