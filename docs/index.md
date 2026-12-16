@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1726 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1727 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1662,6 +1662,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Phoenix (Estados Unidos) vs Santos (Brasil): Phoenix (Estados Unidos) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-santos-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-santos-br>
 - [Venta en Phoenix (Estados Unidos) vs Sapucaia do Sul (Brasil): Phoenix (Estados Unidos) es 7,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sapucaia-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sapucaia-do-sul-br>
 - [Venta en Phoenix (Estados Unidos) vs Saskatoon (Canadá): Phoenix (Estados Unidos) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-saskatoon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-saskatoon-ca>
+- [Venta en Phoenix (Estados Unidos) vs Sesimbra (Portugal): Sesimbra (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sesimbra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sesimbra-pt>
 - [Venta en Phoenix (Estados Unidos) vs Setúbal (Portugal): Setúbal (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-setubal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-setubal-pt>
 - [Venta en Phoenix (Estados Unidos) vs Sintra (Portugal): Sintra (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-sintra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-sintra-pt>
 - [Venta en Phoenix (Estados Unidos) vs Soacha (Colombia): Phoenix (Estados Unidos) es 8,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-phoenix-us-vs-soacha-co.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-phoenix-us-vs-soacha-co>
