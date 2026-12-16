@@ -1,4 +1,4 @@
-# Estudios de vivienda: Estados Unidos — Aptología (1736 estudios)
+# Estudios de vivienda: Estados Unidos — Aptología (1737 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1118,6 +1118,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Dallas (Estados Unidos) vs Lyon (Francia): Lyon (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-lyon-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-lyon-fr>
 - [Venta en Dallas (Estados Unidos) vs Madalena (Portugal): Madalena (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-madalena-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-madalena-pt>
 - [Venta en Dallas (Estados Unidos) vs Madrid (España): Madrid (España) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-madrid-es) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-madrid-es>
+- [Venta en Dallas (Estados Unidos) vs Mafra (Portugal): Mafra (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-mafra-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-mafra-pt>
 - [Venta en Dallas (Estados Unidos) vs Maldonado (Uruguay): Dallas (Estados Unidos) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-maldonado-uy) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-maldonado-uy>
 - [Venta en Dallas (Estados Unidos) vs Mar Azul (Argentina): Dallas (Estados Unidos) es 2,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-mar-azul-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-mar-azul-ar>
 - [Venta en Dallas (Estados Unidos) vs Mar de Ajo (Argentina): Dallas (Estados Unidos) es 6,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-estados-unidos-544e93.readthedocs.io/es/latest/comparar-venta-dallas-us-vs-mar-de-ajo-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-dallas-us-vs-mar-de-ajo-ar>
